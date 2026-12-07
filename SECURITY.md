@@ -6,7 +6,7 @@
 - The bridge exposes no generic filesystem, shell, token, or database access. Completing schema-derived validation for every channel remains a hardening task.
 - SQLite contains migration metadata including Drive names and paths, owner/permission identities, Gmail source IDs and labels, contact resource identifiers, and Calendar identifiers. It does not contain OAuth tokens, Gmail bodies/raw MIME, full Contact bodies, or Calendar descriptions. Treat the database and evidence folders as sensitive personal data.
 - Dry-run is the default. The source role uses read-only scopes. No source deletion/trashing/synchronisation code exists.
-- Source and destination verified email addresses must differ. Destination allow-list defaults to `joshualparris@gmail.com` and `joshparriscornerstone@gmail.com`.
+- Source and destination verified email addresses must differ. Destination allow-list defaults to `destination@gmail.example` and `second-destination@gmail.example`.
 - Credentials can be revoked at Google and removed from the local keychain from the Security screen.
 - rclone is spawned without a shell using validated remote names and absolute non-root destinations. Only non-destructive copy/check and inspection operations are used.
 - The rclone config is never opened, displayed, copied, or included in reports. Subprocess logs receive token-pattern redaction but may still contain filenames and paths, so local application state must be access-controlled.

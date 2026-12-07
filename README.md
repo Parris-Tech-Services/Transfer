@@ -1,6 +1,6 @@
 # Cornerstone Lifeboat
 
-A local-first Electron migration cockpit for `joshua.parris@cornerstone.edu.au` to `joshualparris@gmail.com`, with `joshparriscornerstone@gmail.com` as the approved fallback. Phase 2 adds a real, managed and resumable Google Drive-to-local/NAS backup using `rclone copy`, non-destructive verification, a persistent Drive manifest, and a shared-with-me audit.
+A local-first Electron migration cockpit for `source@school.example` to `destination@gmail.example`, with `second-destination@gmail.example` as the approved fallback. Phase 2 adds a real, managed and resumable Google Drive-to-local/NAS backup using `rclone copy`, non-destructive verification, a persistent Drive manifest, and a shared-with-me audit.
 
 Phase 3 adds Gmail copy and verification. No source deletion, Gmail send method, or `rclone sync` operation exists.
 
@@ -76,8 +76,8 @@ npm run build
 3. Under **Google Auth platform**, configure the app name and contact email. Choose **External** unless your Workspace administrator makes an internal app available. Add both accounts as test users while the app is in testing.
 4. Configure the scopes the app requests. Source consent uses Gmail read-only, Drive read-only, Contacts read-only, Other Contacts read-only, and Calendar read-only. The initial destination connection requests identity only; Gmail, Contacts, and Calendar write scopes are requested separately when each module is opened. Workspace policy can still block these.
 5. Under **Clients**, create an OAuth client of type **Desktop app** and download its JSON. Never commit this file.
-6. Start Lifeboat, open **Accounts**, select the JSON, connect **source**, and sign in as `joshua.parris@cornerstone.edu.au`.
-7. Connect **destination** separately and sign in as `joshualparris@gmail.com` or `joshparriscornerstone@gmail.com`. The app rejects identical accounts and other destinations.
+6. Start Lifeboat, open **Accounts**, select the JSON, connect **source**, and sign in as `source@school.example`.
+7. Connect **destination** separately and sign in as `destination@gmail.example` or `second-destination@gmail.example`. The app rejects identical accounts and other destinations.
 8. Run **Inventory**. Admin-blocked APIs appear as module warnings while successful modules remain in the snapshot.
 9. Export the reports to the NAS or another protected folder. Inventory is evidence only; it does not mean migration is complete.
 
