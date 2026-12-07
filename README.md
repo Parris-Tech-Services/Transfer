@@ -94,3 +94,7 @@ Dry runs and inventories perform no live writes. Every copy module requires sepa
 Engineering principles: v5.1  
 Assurance tier: 3  
 Canonical repository: https://github.com/Parris-Tech-Services/Transfer
+
+## Local account settings
+
+Set `TRANSFER_SOURCE_EMAIL`, `TRANSFER_DESTINATION_EMAIL` and `TRANSFER_FALLBACK_EMAIL` in your local environment before first run. Real addresses are deliberately kept out of this public repository.

@@ -85,9 +85,10 @@ const settingsSchema = z.object({
 const defaults = {
   deadline: "2026-08-14",
   dryRun: true,
-  sourceEmail: "joshua.parris@cornerstone.edu.au",
-  destinationEmail: "joshualparris@gmail.com",
-  fallbackEmail: "joshparriscornerstone@gmail.com",
+  // Real addresses come from the local environment, not from public source.
+  sourceEmail: process.env.TRANSFER_SOURCE_EMAIL ?? "source@example.com",
+  destinationEmail: process.env.TRANSFER_DESTINATION_EMAIL ?? "destination@example.com",
+  fallbackEmail: process.env.TRANSFER_FALLBACK_EMAIL ?? "fallback@example.com",
 };
 const activityClock = new Map<string, number>();
 function recordActivity(module: string, value: any, level = "info") {
